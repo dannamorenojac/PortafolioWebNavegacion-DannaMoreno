@@ -1,0 +1,61 @@
+/* Mobile-first */
+.sobreMi__container {
+  background-color: var(--secondary);
+  color: var(--black);
+  padding: 36px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sobreMi__title {
+  position: relative;
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--black);
+  padding-bottom: 12px;
+}
+
+.sobreMi__title::after {
+  content: "";
+  display: block;
+  width: 68px;
+  height: 5px;
+  margin-top: 10px;
+  background-color: var(--primary);
+}
+
+.sobreMi__description {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--black);
+}
+
+.sobreMi__highlight {
+  font-weight: 700;
+  color: var(--black);
+}
+
+/* Escritorio (>= 768px) */
+@media (min-width: 768px) {
+  .sobreMi__container {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 48px;
+    padding: 56px 48px;
+  }
+
+  .sobreMi__title {
+    flex: 0 0 240px;
+    font-size: 2.4rem;
+  }
+
+  .sobreMi__description {
+    flex: 1;
+    max-width: 720px;
+    font-size: 1.15rem;
+  }
+}

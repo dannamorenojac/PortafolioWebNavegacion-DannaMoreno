@@ -1,0 +1,25 @@
+/* Mobile-first */
+.footer__container {
+  background-color: var(--secondary);
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer__text {
+  margin: 0;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--fitht);
+}
+
+/* Escritorio (>= 768px) */
+@media (min-width: 768px) {
+  .footer__container {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 18px 48px;
+  }
+}

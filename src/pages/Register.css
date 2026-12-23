@@ -1,0 +1,8 @@
+.auth__btn--secondary {
+  background-color: var(--secondary);
+  color: var(--black);
+}
+
+.auth__btn--secondary:hover {
+  background-color: var(--fourth);
+}

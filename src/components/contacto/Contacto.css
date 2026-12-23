@@ -1,0 +1,65 @@
+/* Mobile-first */
+.contacto__container {
+  background-color: var(--primary);
+  padding: 48px 20px;
+}
+
+.contacto__title {
+  margin: 0 0 12px 0;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--fitht);
+}
+
+.contacto__desc {
+  margin: 0 0 28px 0;
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--portfolio);
+  max-width: 480px;
+}
+
+.contacto__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.contacto__pill {
+  background-color: var(--portfolio);
+  color: var(--black);
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.contacto__pill--correo {
+  padding: 12px 24px;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+.contacto__pill--icono {
+  width: 56px;
+  height: 46px;
+}
+
+.contacto__icon {
+  width: 24px;
+  height: 24px;
+}
+
+/* Escritorio (>= 768px) */
+@media (min-width: 768px) {
+  .contacto__container {
+    padding: 64px 48px;
+  }
+
+  .contacto__title {
+    font-size: 3.5rem;
+  }
+}
